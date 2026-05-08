@@ -1,0 +1,37 @@
+<?php
+require_once 'functions/generateur.php';
+$planning = genererPlanning();
+sauvegarderPlanning($planning);
+?>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>SGA UPC - Planning</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gestion des Auditoires - UPC</h1>
+        <table>
+            <tr>
+                <th>Jour</th>
+                <th>Heure</th>
+                <th>Salle</th>
+                <th>Cours</th>
+                <th>Promotion</th>
+            </tr>
+            <?php foreach ($planning as $s): ?>
+            <tr>
+                <td><strong><?= $s['jour'] ?></strong></td>
+                <td><span class="badge"><?= $s['heure'] ?></span></td>
+                <td><?= $s['salle'] ?></td>
+                <td><?= $s['cours'] ?></td>
+                <td><?= $s['promo'] ?></td>
+            </tr>
+            <?php endforeach; ?>
+        </table>
+        <a href="modules/ajouter_salle.php" class="badge"> + Ajouter une salle</a>
+    </div>
+</body>
+</html>

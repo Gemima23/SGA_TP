@@ -1,0 +1,6 @@
+[
+    {"id": 1, "nom": "PHP", "id_promo": 2},
+    {"id": 2, "nom": "Algorithmique", "id_promo": 1},
+    {"id": 3, "nom": "Data Science", "id_promo": 3},
+    {"id": 4, "nom": "Réseaux", "id_promo": 4}
+]

@@ -1,0 +1,71 @@
+body 
+{ font-family: 'Segoe UI', 
+    sans-serif; background: #f4f7f6; padding: 20px; }
+.container { max-width: 900px; margin: auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+h1 { color: #003366; text-align: center; border-bottom: 2px solid #f1c40f; padding-bottom: 10px; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th { background: #003366; color: white; padding: 12px; text-align: left; }
+td { padding: 10px; border-bottom: 1px solid #eee; }
+tr:hover { background: #f9f9f9; }
+.badge { background: #f1c40f; padding: 4px 8px; border-radius: 4px; font-weight: bold; font-size: 0.8em; }
+/* Styles pour le Formulaire d'Ajout */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: 20px 0;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+label {
+    font-weight: bold;
+    color: var(--upc-blue);
+}
+
+input[type="text"], 
+input[type="number"], 
+select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+input:focus {
+    border-color: var(--upc-blue);
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,51,102,0.2);
+}
+
+.btn-submit {
+    background-color: var(--upc-blue);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #002244;
+}
+
+.btn-back {
+    display: inline-block;
+    margin-top: 10px;
+    color: #666;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.btn-back:hover {
+    text-decoration: underline;
+}

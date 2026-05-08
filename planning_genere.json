@@ -1,0 +1,28 @@
+<?php
+require_once 'functions/generateur.php';
+$monPlanning = genererPlanning();
+?>
+
+<h3>Planning Hebdomadaire Généré</h3>
+<table>
+    <thead>
+        <tr>
+            <th>Jour</th>
+            <th>Heure</th>
+            <th>Salle</th>
+            <th>Cours</th>
+            <th>Promotion</th>
+        </tr>
+    </thead>
+    <tbody>
+        <?php foreach ($monPlanning as $seance): ?>
+            <tr>
+                <td><?= $seance['jour'] ?></td>
+                <td><?= $seance['heure'] ?></td>
+                <td><?= $seance['salle'] ?></td>
+                <td><?= $seance['cours'] ?></td>
+                <td><?= $seance['promotion'] ?></td>
+            </tr>
+        <?php endforeach; ?>
+    </tbody>
+</table>
